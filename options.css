@@ -1,0 +1,15 @@
+:root { color-scheme: light dark; font: 14px/1.6 system-ui, sans-serif; }
+main { max-width: 760px; margin: 32px auto; padding: 0 16px; }
+h1 { font-size: 20px; }
+h2 { font-size: 16px; margin-top: 28px; }
+.note { color: GrayText; margin: 4px 0 12px; }
+.check { display: flex; gap: 8px; align-items: flex-start; }
+table { width: 100%; border-collapse: collapse; }
+th { text-align: left; font-weight: 600; padding: 4px; }
+td { padding: 4px; }
+td input:not([type="checkbox"]), td select { width: 100%; box-sizing: border-box; padding: 4px 6px; }
+.center { text-align: center; }
+.actions { display: flex; gap: 8px; align-items: center; margin-top: 12px; }
+button { padding: 4px 12px; }
+.primary { font-weight: 600; }
+#status { color: GrayText; }

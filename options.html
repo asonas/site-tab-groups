@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Site Tab Groups</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <!-- Text comes from _locales/<lang>/messages.json: data-i18n sets the text, data-i18n-placeholder the placeholder. -->
+  <main>
+    <h1>Site Tab Groups</h1>
+
+    <section>
+      <h2 data-i18n="dedupeHeading"></h2>
+      <label class="check">
+        <input type="checkbox" id="dedupe">
+        <span data-i18n="dedupeLabel"></span>
+      </label>
+      <p class="note" data-i18n="dedupeNote"></p>
+    </section>
+
+    <section>
+      <h2 data-i18n="rulesHeading"></h2>
+      <p class="note" data-i18n="rulesNote"></p>
+      <table>
+        <thead>
+          <tr>
+            <th data-i18n="columnHost"></th>
+            <th data-i18n="columnTitle"></th>
+            <th data-i18n="columnColor"></th>
+            <th data-i18n="columnIgnoreQuery"></th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="rules"></tbody>
+      </table>
+      <div class="actions">
+        <button type="button" id="add" data-i18n="addRule"></button>
+        <button type="button" id="save" class="primary" data-i18n="save"></button>
+        <span id="status" role="status"></span>
+      </div>
+    </section>
+  </main>
+  <template id="row">
+    <tr>
+      <td><input name="host" placeholder="example.com" required></td>
+      <td><input name="title" data-i18n-placeholder="titlePlaceholder"></td>
+      <td><select name="color"></select></td>
+      <td class="center"><input type="checkbox" name="ignoreQuery"></td>
+      <td><button type="button" class="remove" data-i18n="remove"></button></td>
+    </tr>
+  </template>
+  <script type="module" src="options.js"></script>
+</body>
+</html>

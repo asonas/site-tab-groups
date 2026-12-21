@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <!-- The Web Store asks for 16px of transparent padding around a 96px mark. -->
+  <rect x="16" y="16" width="96" height="96" rx="22" fill="#1f2430"/>
+  <!-- Three tab groups: a colored label followed by its tabs. -->
+  <rect x="30" y="34" width="24" height="14" rx="7" fill="#fbbc04"/>
+  <rect x="58" y="34" width="16" height="14" rx="4" fill="#e8eaed"/>
+  <rect x="78" y="34" width="20" height="14" rx="4" fill="#e8eaed"/>
+  <rect x="30" y="57" width="24" height="14" rx="7" fill="#8ab4f8"/>
+  <rect x="58" y="57" width="26" height="14" rx="4" fill="#e8eaed"/>
+  <rect x="30" y="80" width="24" height="14" rx="7" fill="#81c995"/>
+  <rect x="58" y="80" width="14" height="14" rx="4" fill="#e8eaed"/>
+  <rect x="76" y="80" width="14" height="14" rx="4" fill="#e8eaed" opacity="0.55"/>
+</svg>

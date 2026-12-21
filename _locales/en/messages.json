@@ -1,0 +1,40 @@
+{
+  "extDescription": { "message": "Groups the tabs of the sites you choose by site, and switches to an open tab instead of opening the same page twice." },
+  "actionTitle": { "message": "Site Tab Groups settings" },
+
+  "dedupeHeading": { "message": "Tabs that show the same page" },
+  "dedupeLabel": { "message": "When a page is already open, close the new tab and switch to the open one" },
+  "dedupeNote": { "message": "This works on every site, not only the hosts in the rules. If the open tab is in a group, it moves to the front of that group. Only a newly opened tab is closed. A tab where you followed a link, a duplicated tab, and tabs restored at startup stay open. The part of the URL after # is ignored." },
+
+  "rulesHeading": { "message": "Group rules" },
+  "rulesNote": { "message": "A host also matches its subdomains, so example.com matches www.example.com. To put several hosts in one group, separate them with commas, as in drive.google.com, docs.google.com. When a URL matches more than one rule, the rule with the longest host wins. An empty group name uses the first host, and the Auto color picks the same color for that host every time. Each window gets its own groups, and pinned tabs never move. With Ignore query on, URLs that differ only after ? count as the same page." },
+  "columnHost": { "message": "Host" },
+  "columnTitle": { "message": "Group name" },
+  "columnColor": { "message": "Color" },
+  "columnIgnoreQuery": { "message": "Ignore query" },
+  "titlePlaceholder": { "message": "Empty: the host" },
+  "addRule": { "message": "Add rule" },
+  "save": { "message": "Save" },
+  "remove": { "message": "Delete" },
+
+  "colorAuto": { "message": "Auto" },
+  "color_grey": { "message": "Grey" },
+  "color_blue": { "message": "Blue" },
+  "color_red": { "message": "Red" },
+  "color_yellow": { "message": "Yellow" },
+  "color_green": { "message": "Green" },
+  "color_pink": { "message": "Pink" },
+  "color_purple": { "message": "Purple" },
+  "color_cyan": { "message": "Cyan" },
+  "color_orange": { "message": "Orange" },
+
+  "saved": { "message": "Saved" },
+  "savedDropped": {
+    "message": "Saved. Removed $COUNT$ rows with no host.",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "saveFailed": {
+    "message": "Could not save: $ERROR$",
+    "placeholders": { "error": { "content": "$1" } }
+  }
+}

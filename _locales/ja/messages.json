@@ -1,0 +1,40 @@
+{
+  "extDescription": { "message": "指定したサイトのタブを、サイト名のタブグループに自動でまとめます。同じページが開いていれば、新しいタブを開かずにそのタブへ切り替えます。" },
+  "actionTitle": { "message": "Site Tab Groups の設定" },
+
+  "dedupeHeading": { "message": "同じページのタブ" },
+  "dedupeLabel": { "message": "同じページが既に開いていれば、新しいタブを閉じてそのタブに切り替える" },
+  "dedupeNote": { "message": "ルールに無いサイトのタブにも働きます。切り替えたタブがグループに入っていれば、そのグループの先頭に移します。閉じるのは新しく開いたタブだけで、開いているタブの中でリンクをたどった時、タブを複製した時、起動直後に復元したタブはそのままにします。URL の # 以降は比べません。" },
+
+  "rulesHeading": { "message": "グループのルール" },
+  "rulesNote": { "message": "ホストはサブドメインも含みます（example.com は www.example.com にも当てはまります）。カンマで区切って複数のホストを書くと、同じグループに入ります（drive.google.com, docs.google.com）。複数のルールに当てはまる時は、長いホストのルールを使います。グループ名を空にすると先頭のホスト名を使い、色を「自動」にするとホスト名から毎回同じ色を選びます。グループはウィンドウごとに作り、ピン留めしたタブは動かしません。「クエリを無視」にすると、? 以降だけが違う URL も同じページとして扱います。" },
+  "columnHost": { "message": "ホスト" },
+  "columnTitle": { "message": "グループ名" },
+  "columnColor": { "message": "色" },
+  "columnIgnoreQuery": { "message": "クエリを無視" },
+  "titlePlaceholder": { "message": "空ならホスト名" },
+  "addRule": { "message": "ルールを追加" },
+  "save": { "message": "保存" },
+  "remove": { "message": "削除" },
+
+  "colorAuto": { "message": "自動" },
+  "color_grey": { "message": "グレー" },
+  "color_blue": { "message": "青" },
+  "color_red": { "message": "赤" },
+  "color_yellow": { "message": "黄" },
+  "color_green": { "message": "緑" },
+  "color_pink": { "message": "ピンク" },
+  "color_purple": { "message": "紫" },
+  "color_cyan": { "message": "シアン" },
+  "color_orange": { "message": "オレンジ" },
+
+  "saved": { "message": "保存しました" },
+  "savedDropped": {
+    "message": "保存しました（ホストが空の $COUNT$ 行は除きました）",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "saveFailed": {
+    "message": "保存できませんでした: $ERROR$",
+    "placeholders": { "error": { "content": "$1" } }
+  }
+}
