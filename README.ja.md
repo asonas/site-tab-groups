@@ -5,6 +5,8 @@
 Site Tab Groups は、指定したサイトのタブをサイトごとのタブグループにまとめる、Chrome と Firefox 向けの拡張機能です。
 同じページを開こうとしたときは、新しいタブを増やさずに、既に開いているタブへ切り替えます。
 
+[Chrome ウェブストアからインストール](https://chromewebstore.google.com/detail/site-tab-groups/gcnmdngggcopkcmcmocpfjaomjhhheji)
+
 ![縦タブでサイトごとにまとまったタブ。2つのホストをまとめた「Docs」、「wiki.example.org」、「Board」のグループが並ぶ](docs/images/tabs.png)
 
 ## サイトごとのタブグループ
@@ -60,12 +62,11 @@ Google ドキュメントの共有リンクに付く `?usp=sharing` のように
 
 設定画面は日本語と英語に対応しています。ブラウザの表示言語に合わせて切り替わり、日本語以外の言語では英語で表示します。
 
-## インストール
+## ソースからインストール
 
 Chrome と、Firefox 140 以降で動きます。
 Firefox で 140 以降に限るのは、拡張機能からタブグループを操作する API と、アドオンの審査に提出するデータ収集の申告が、140 でそろうためです。
 
-ストアにはまだ公開していないので、ソースからビルドして読み込みます。
 ビルドには Node.js と `zip` コマンドが必要です。
 
 ```sh
