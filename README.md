@@ -5,7 +5,7 @@
 Site Tab Groups is a Chrome and Firefox extension that puts the tabs of the sites you choose into one tab group per site.
 When you open a page that is already open in another tab, the extension switches to that tab instead of keeping a second copy.
 
-[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/site-tab-groups/gcnmdngggcopkcmcmocpfjaomjhhheji)
+[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/site-tab-groups/gcnmdngggcopkcmcmocpfjaomjhhheji) | [Install from Firefox Add-ons](https://addons.mozilla.org/firefox/addon/site-tab-groups/)
 
 ![Vertical tabs grouped by site. A "Docs" group holds two hosts, followed by a "wiki.example.org" group and a "Board" group.](docs/images/tabs.png)
 
